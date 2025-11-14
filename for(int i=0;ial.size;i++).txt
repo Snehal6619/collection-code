@@ -1,0 +1,54 @@
+for(int i=0;i<al.size;i++)
+{
+	Object obj=al.get(I);
+	System.out.println(obj);
+}
+
+import java.util.*;
+public class CollApp{
+public static void main(String x[])
+{
+	Vector al=new Vector(); 
+	al.add(10);
+	al.add(20);
+	al.add(30);
+	al.add(40);
+	al.add(50);
+	al.add(60);
+	System.out.println("element of vector using for loop");
+	for(int i=0;i<al.size();i++)
+	{
+	   Object obj=al.get(i);
+	   System.out.println(obj);
+	}
+}
+}
+
+
+
+
+for(Object obj:al)
+{
+	Sytsem.out.println(obj);
+}
+
+
+import java.util.*;
+public class CollApp{
+public static void main(String x[])
+{
+	Vector al=new Vector(); 
+	al.add(10);
+	al.add(20);
+	al.add(30);
+	al.add(40);
+	al.add(50);
+	al.add(60);
+	System.out.println("element of vector using Inhance for Iterator");
+	for(Object obj:al)
+	{
+	System.out.println(obj);
+	}
+	
+}
+}
